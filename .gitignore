@@ -1,0 +1,46 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Notebook artifacts
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated data and artifacts
+data/plantvillage_no_background/
+parquet/
+models_output/
+logs/
+deliverables/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Streamlit and Spark runtime artifacts
+.streamlit/
+*.log
+*.tmp
+*.bak
+*.swp
